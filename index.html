@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ресторан «Парковый» — банкеты, завтраки, торты на заказ, винные вечера и детские мастер-классы.">
+  <title>Парковый — ресторан</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Marck+Script&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__leaf">🌿</span>
+        Парковый
+      </a>
+      <nav class="nav">
+        <a href="#banquets">Банкеты</a>
+        <a href="#breakfast">Завтраки</a>
+        <a href="#cakes">Торты</a>
+        <a href="#buffet">Фуршет</a>
+        <a href="#wine">Вино</a>
+        <a href="#kids">Детям</a>
+      </nav>
+      <a href="tel:740077" class="phone-badge">74-00-77</a>
+      <button class="burger" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__leaves" aria-hidden="true">
+        <svg viewBox="0 0 120 120" class="leaf leaf--1"><path d="M60 10C30 40 20 70 60 110C100 70 90 40 60 10Z" fill="currentColor"/></svg>
+        <svg viewBox="0 0 120 120" class="leaf leaf--2"><path d="M60 10C30 40 20 70 60 110C100 70 90 40 60 10Z" fill="currentColor"/></svg>
+        <svg viewBox="0 0 120 120" class="leaf leaf--3"><path d="M60 10C30 40 20 70 60 110C100 70 90 40 60 10Z" fill="currentColor"/></svg>
+      </div>
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Ресторан · Кафе · Банкетный зал</p>
+        <h1 class="hero__title">Парковый</h1>
+        <p class="hero__slogan">Праздник начинается здесь</p>
+        <a href="tel:740077" class="hero__phone">74-00-77</a>
+      </div>
+    </section>
+
+    <div class="container flyers-wrap">
+      <div class="flyers-grid">
+
+        <!-- Банкет -->
+        <article id="banquets" class="flyer flyer--banquet">
+          <div class="flyer__ribbon">Банкеты</div>
+          <div class="flyer__deco flyer__deco--plate" aria-hidden="true">🍽</div>
+          <h2 class="flyer__title">Ваш лучший<br>банкет</h2>
+          <p class="flyer__subtitle">Свадьба · Юбилей · Тематическая вечеринка</p>
+          <ul class="flyer__list">
+            <li>Изысканное меню и авторская подача</li>
+            <li>Уютный банкетный зал</li>
+            <li>Свой алкоголь — <em>без пробкового сбора</em></li>
+          </ul>
+          <div class="flyer__price">
+            <span class="flyer__price-from">от</span>
+            <span class="flyer__price-num">2 500 ₽</span>
+            <span class="flyer__price-unit">/ чел.</span>
+          </div>
+          <a href="tel:740077" class="flyer__btn">Заказать банкет</a>
+        </article>
+
+        <!-- Мастер-класс -->
+        <article id="masterclass" class="flyer flyer--master">
+          <div class="flyer__ribbon flyer__ribbon--orange">Детям</div>
+          <div class="flyer__chef" aria-hidden="true">👨‍🍳</div>
+          <h2 class="flyer__title">Детский<br>кулинарный<br>мастер-класс</h2>
+          <p class="flyer__text">Живая практика вместо скучной теории — и вкусный результат в конце!</p>
+          <div class="flyer__badges">
+            <span class="badge badge--yellow">от 10 чел.</span>
+            <span class="badge badge--coral">500 ₽ / участник</span>
+          </div>
+          <a href="tel:740077" class="flyer__btn flyer__btn--orange">Записать группу</a>
+        </article>
+
+        <!-- Торты -->
+        <article id="cakes" class="flyer flyer--cakes">
+          <div class="flyer__ribbon flyer__ribbon--pink">Кондiterская</div>
+          <div class="flyer__deco flyer__deco--cake" aria-hidden="true">🎂</div>
+          <h2 class="flyer__title">Торты<br>на заказ</h2>
+          <p class="flyer__note">Цена за 1 кг · мин. заказ 2 кг</p>
+          <div class="cake-menu">
+            <div class="cake-item"><span>Медовик</span><span>1 000 ₽</span></div>
+            <div class="cake-item"><span>Наполеон</span><span>1 000 ₽</span></div>
+            <div class="cake-item"><span>Молочная девочка</span><span>1 500 ₽</span></div>
+            <div class="cake-item"><span>Красный бархат</span><span>1 000 ₽</span></div>
+            <div class="cake-item"><span>Меренговый рулет</span><span>1 500 ₽</span></div>
+            <div class="cake-item"><span>Шоколадный</span><span>1 500 ₽</span></div>
+            <div class="cake-item"><span>Морковный</span><span>1 500 ₽</span></div>
+            <div class="cake-item"><span>Баскский чизкейк</span><span>1 500 ₽</span></div>
+          </div>
+          <a href="tel:740077" class="flyer__btn flyer__btn--pink">Заказать торт</a>
+        </article>
+
+        <!-- Фуршет -->
+        <article id="buffet" class="flyer flyer--buffet">
+          <div class="flyer__ribbon">Фуршет</div>
+          <h2 class="flyer__title">Меню<br>фуршета</h2>
+          <p class="flyer__quote">«Вкус праздника в каждой детали»</p>
+          <div class="buffet-cols">
+            <div>
+              <h3>Закуски</h3>
+              <ul>
+                <li>Тарталетки «Цезарь» <b>120 ₽</b></li>
+                <li>Тарталетки «Оливье» <b>100 ₽</b></li>
+                <li>Тарталетки с лососем <b>150 ₽</b></li>
+                <li>Канапе «Греческий» <b>120 ₽</b></li>
+                <li>Канапе «Капрезе» <b>130 ₽</b></li>
+              </ul>
+            </div>
+            <div>
+              <h3>Пирожные</h3>
+              <ul>
+                <li>«Картошка» <b>80 ₽</b></li>
+                <li>Муравейник <b>100 ₽</b></li>
+                <li>Заварное <b>80 ₽</b></li>
+                <li>Эклер <b>100 ₽</b></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Винный вечер -->
+        <article id="wine" class="flyer flyer--wine">
+          <div class="flyer__ribbon flyer__ribbon--gold">Винные вечера</div>
+          <div class="flyer__deco flyer__deco--wine" aria-hidden="true">🍷</div>
+          <h2 class="flyer__title">Вечер<br>вина</h2>
+          <p class="flyer__text">Идеально для дня рождения или камерной встречи</p>
+          <ul class="flyer__list flyer__list--light">
+            <li>2 вида игристого вина</li>
+            <li>4 вида вина</li>
+            <li>Истории от сомелье</li>
+            <li>Закуски фуршета</li>
+          </ul>
+          <div class="flyer__price flyer__price--gold">
+            <span class="flyer__price-from">от</span>
+            <span class="flyer__price-num">3 500 ₽</span>
+            <span class="flyer__price-unit">всё включено</span>
+          </div>
+          <a href="tel:740077" class="flyer__btn flyer__btn--gold">Забронировать</a>
+        </article>
+
+        <!-- Детское меню -->
+        <article id="kids" class="flyer flyer--kids-menu">
+          <div class="flyer__animals" aria-hidden="true">
+            <span>🐻</span><span>🐰</span><span>🦊</span><span>🐸</span>
+          </div>
+          <div class="flyer__ribbon flyer__ribbon--sky">Детское меню</div>
+          <h2 class="flyer__title">Для<br>маленьких<br>гостей</h2>
+          <div class="kids-menu">
+            <div class="kids-item"><span>🥣 Каша</span><b>150 ₽</b></div>
+            <div class="kids-item"><span>🍲 Куриный суп</span><b>180 ₽</b></div>
+            <div class="kids-item"><span>🍔 Мини-бургеры</span><b>280 ₽</b></div>
+            <div class="kids-item"><span>🍟 Картофель фри</span><b>150 ₽</b></div>
+            <div class="kids-item"><span>🍗 Наггетсы</span><b>220 ₽</b></div>
+            <div class="kids-item"><span>🍝 Паста</span><b>250 ₽</b></div>
+            <div class="kids-item"><span>🍕 Пицца</span><b>400 ₽</b></div>
+          </div>
+        </article>
+
+        <!-- Завтраки -->
+        <article id="breakfast" class="flyer flyer--breakfast">
+          <div class="flyer__ribbon">Завтраки</div>
+          <div class="flyer__time">09:00 — 15:00</div>
+          <h2 class="flyer__title">Завтрак<br>в «Парковом»</h2>
+          <div class="breakfast-grid">
+            <div class="bf-item">
+              <span class="bf-name">Деревенский</span>
+              <span class="bf-desc">Яйца, бекон, тосты</span>
+              <span class="bf-price">350 ₽</span>
+            </div>
+            <div class="bf-item">
+              <span class="bf-name">Полянка</span>
+              <span class="bf-desc">Омлет с грибами</span>
+              <span class="bf-price">380 ₽</span>
+            </div>
+            <div class="bf-item">
+              <span class="bf-name">Большой мясной</span>
+              <span class="bf-desc">Мясо, гарнир</span>
+              <span class="bf-price">450 ₽</span>
+            </div>
+            <div class="bf-item">
+              <span class="bf-name">Большой рыбный</span>
+              <span class="bf-desc">Рыба, овощи</span>
+              <span class="bf-price">450 ₽</span>
+            </div>
+            <div class="bf-item">
+              <span class="bf-name">Сырники</span>
+              <span class="bf-desc">Со сметаной</span>
+              <span class="bf-price">280 ₽</span>
+            </div>
+            <div class="bf-item">
+              <span class="bf-name">Блины</span>
+              <span class="bf-desc">С начинкой</span>
+              <span class="bf-price">250 ₽</span>
+            </div>
+          </div>
+          <div class="coffee-strip">
+            <span>☕ Американо 150 ₽</span>
+            <span>Эспрессо 120 ₽</span>
+            <span>Капучино 180 ₽</span>
+            <span>Латте 190 ₽</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <section class="cta">
+      <div class="container">
+        <p class="cta__label">Ресторан «Парковый»</p>
+        <h2 class="cta__title">Забронируйте ваш праздник</h2>
+        <a href="tel:740077" class="cta__phone">74-00-77</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo logo--footer">🌿 Парковый</span>
+      <a href="tel:740077" class="phone-badge phone-badge--footer">74-00-77</a>
+      <p>© 2026 Ресторан «Парковый»</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
